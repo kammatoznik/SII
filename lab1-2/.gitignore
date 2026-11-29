@@ -1,0 +1,8 @@
+# Ignore the virtual environment stored in this lab folder.
+Include/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+__pycache__/
+results/

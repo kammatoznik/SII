@@ -1,0 +1,17 @@
+# Local datasets and generated outputs
+/cifar-10-batches-py/
+/lab4.7z
+**/data/
+**/results/
+**/__pycache__/
+**/*.py[cod]
+
+# Python virtual environments
+**/.venv/
+**/venv/
+/lab1-2/Include/
+/lab1-2/Lib/
+/lab1-2/Scripts/
+/lab1-2/share/
+/lab1-2/pyvenv.cfg
+/lab1-2/.txt
