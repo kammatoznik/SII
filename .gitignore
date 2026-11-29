@@ -2,7 +2,6 @@
 /cifar-10-batches-py/
 /lab4.7z
 **/data/
-**/results/
 **/__pycache__/
 **/*.py[cod]
 

@@ -1,0 +1,70 @@
+{
+  "dataset": "karpathy/tiny_shakespeare",
+  "dataset_source": "https://huggingface.co/datasets/karpathy/tiny_shakespeare",
+  "device": "cpu",
+  "text_characters": 1115394,
+  "vocabulary_size": 65,
+  "train_characters": 1003854,
+  "validation_characters": 55770,
+  "test_characters": 55770,
+  "epochs": 10,
+  "steps_per_epoch": 100,
+  "batch_size": 32,
+  "sequence_length": 128,
+  "best_epoch": 8,
+  "best_validation_loss": 1.811076533794403,
+  "test_loss": 1.8792268872261046,
+  "elapsed_seconds": 64.4,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.944996061325073,
+      "validation_loss": 2.364085686206818
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.2448624897003175,
+      "validation_loss": 2.110884594917297
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.063351800441742,
+      "validation_loss": 2.002044528722763
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.9526473367214203,
+      "validation_loss": 1.9426108717918396
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.8752831506729126,
+      "validation_loss": 1.8833600282669067
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.8284017515182496,
+      "validation_loss": 1.860722118616104
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.790198404788971,
+      "validation_loss": 1.8462394058704377
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.7733797872066497,
+      "validation_loss": 1.811076533794403
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.762285053730011,
+      "validation_loss": 1.8244911909103394
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.7568011426925658,
+      "validation_loss": 1.8234972774982452
+    }
+  ]
+}

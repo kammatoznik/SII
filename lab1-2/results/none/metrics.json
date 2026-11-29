@@ -1,0 +1,93 @@
+{
+  "dataset": "CIFAR-10",
+  "classes": [
+    "самолёт",
+    "автомобиль",
+    "птица",
+    "кот",
+    "олень",
+    "собака",
+    "лягушка",
+    "лошадь",
+    "корабль",
+    "грузовик"
+  ],
+  "device": "cpu",
+  "augmentation": "none",
+  "epochs": 10,
+  "best_epoch": 10,
+  "test_accuracy": 0.7899,
+  "elapsed_seconds": 664.2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.5373990635681152,
+      "train_accuracy": 0.43396,
+      "test_loss": 1.150055121421814,
+      "test_accuracy": 0.5798
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.1928434160995482,
+      "train_accuracy": 0.57066,
+      "test_loss": 0.9671414251327515,
+      "test_accuracy": 0.6497
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0334092639160157,
+      "train_accuracy": 0.6365,
+      "test_loss": 0.8682526630401611,
+      "test_accuracy": 0.6915
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.9364450192260743,
+      "train_accuracy": 0.6725,
+      "test_loss": 0.7927167601585389,
+      "test_accuracy": 0.721
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8660938543319702,
+      "train_accuracy": 0.69858,
+      "test_loss": 0.719053517150879,
+      "test_accuracy": 0.748
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.800783332901001,
+      "train_accuracy": 0.72028,
+      "test_loss": 0.7013156133651733,
+      "test_accuracy": 0.7596
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.757608590373993,
+      "train_accuracy": 0.73484,
+      "test_loss": 0.6455524328231812,
+      "test_accuracy": 0.7759
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.7145859854888916,
+      "train_accuracy": 0.75162,
+      "test_loss": 0.6264994173049927,
+      "test_accuracy": 0.7818
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6884218923950195,
+      "train_accuracy": 0.76012,
+      "test_loss": 0.6164578232765198,
+      "test_accuracy": 0.7851
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6714085494613647,
+      "train_accuracy": 0.76592,
+      "test_loss": 0.6068950308799743,
+      "test_accuracy": 0.7899
+    }
+  ]
+}
